@@ -25,7 +25,7 @@
 - **Input**: add(2, 3)
 - **Expected Output**: Result: 5
 - **Actual Output**: Result: 5 ✅
-- **Test**: Compiled with gcc and ran; prints "Result: 5".
+- **Test**: Assertions for add(2, 3) == 5, add(0, 0) == 0, add(-1, 1) == 0 in the file; compiled with gcc and ran; prints "Result: 5" and "bug4_fixed: all tests pass".
 - **Manual Tweaks**: None.
 
 ## Bug 5 – bug5_fixed.js
