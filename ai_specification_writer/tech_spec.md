@@ -23,3 +23,13 @@
 - PATCH /bookings/{id} - body: status (accepted/declined/cancelled)
 - POST /payment/charge - body: booking_id, payment_method_id
 - GET /users/{id}/eco-impact - returns total CO2 saved and monthly summary
+
+## Error Responses
+- 400 Bad Request: invalid or missing parameters
+- 401 Unauthorized: missing or invalid session token
+- 404 Not Found: ride or booking does not exist
+- 409 Conflict: no seats available for the requested ride
+
+## Status Values
+- Ride status: open, full, completed, cancelled
+- Booking status: pending, accepted, declined, cancelled

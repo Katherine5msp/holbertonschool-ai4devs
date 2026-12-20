@@ -119,3 +119,8 @@ As a driver, I want route matching that limits detours so that sharing does not 
 - Routes over the limit are not suggested.
 
 **Priority**: Low
+
+## Edge Cases
+
+- Offline booking: if the connection is lost during booking, the reservation is not confirmed and the passenger is notified to retry.
+- Cancellation: cancelling less than 1 hour before departure notifies the other party and frees the seat.

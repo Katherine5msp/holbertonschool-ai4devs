@@ -24,3 +24,5 @@ Enable commuters to share rides efficiently, reducing cost and emissions. Carpoo
 - Built for corporate commutes, with employer dashboards and eco-impact reporting
 - Route-based matching that keeps detours short
 - Trust features (verified profiles, ratings) designed for coworkers sharing rides
+
+Note: eco-impact figures are estimates based on shared distance, not direct measurements.
