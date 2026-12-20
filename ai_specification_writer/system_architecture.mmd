@@ -1,0 +1,13 @@
+graph TD
+ A[Mobile App] --> B[API Gateway]
+ B --> C[Auth Service]
+ B --> D[Ride Matching Service]
+ B --> E[Booking Service]
+ B --> F[Payment Service]
+ B --> G[Notification Service]
+ B --> H[Eco-Impact Service]
+ C --> I[(Database)]
+ D --> I
+ E --> I
+ F --> I
+ H --> I

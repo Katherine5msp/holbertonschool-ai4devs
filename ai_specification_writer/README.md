@@ -6,3 +6,5 @@ Product specification documents generated and refined with AI assistance.
 
 - product_idea.md - CarpoolConnect product idea (Task 0)
 - user_stories.md - 12 user stories with acceptance criteria and priorities (Task 1)
+- tech_spec.md - technical specification (Task 2)
+- system_architecture.mmd - Mermaid architecture diagram (Task 2)
