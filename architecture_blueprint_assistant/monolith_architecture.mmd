@@ -1,0 +1,16 @@
+graph TD
+ A[User] --> B[Mobile App]
+ B --> C[Monolith Application]
+ C --> D[Auth Module]
+ C --> E[Ride Matching Module]
+ C --> F[Booking Module]
+ C --> G[Payment Module]
+ C --> H[Notification Module]
+ C --> I[Eco-Impact Module]
+ D --> J[(PostgreSQL Database)]
+ E --> J
+ F --> J
+ G --> J
+ I --> J
+ G --> K[External Payment Gateway]
+ H --> L[Push and Email Providers]
