@@ -1,0 +1,18 @@
+graph TD
+ A[User] --> B[Mobile App]
+ B --> C[API Gateway]
+ C --> D[Auth Service]
+ C --> E[Ride Matching Service]
+ C --> F[Booking Service]
+ C --> G[Payment Service]
+ C --> H[Notification Service]
+ C --> I[Eco-Impact Service]
+ D --> J[(PostgreSQL)]
+ E --> K[(PostgreSQL Geo)]
+ F --> L[(PostgreSQL)]
+ G --> M[(PostgreSQL)]
+ H --> N[(Redis Queue)]
+ I --> O[(PostgreSQL)]
+ F --> Q[Message Queue]
+ Q --> H
+ Q --> I
