@@ -1,0 +1,41 @@
+# Copilot and AI assistant settings for IDE Workflow Integration
+languages:
+  python:
+    style_guide: "black"
+    type_hints: true
+    pep8: true
+    docstrings: true
+  javascript:
+    style_guide: "airbnb"
+    semicolons: true
+    prefer_const: true
+  html:
+    semantic_elements: true
+    accessibility: true
+  css:
+    responsive_design: true
+    readable_contrast: true
+  markdown:
+    clear_headings: true
+    verify_line_counts: true
+workflows:
+  code_review:
+    enabled: true
+    focus_areas: ["security", "performance", "readability", "error_handling"]
+  documentation_generator:
+    enabled: true
+    focus_areas: ["readme", "setup_notes", "function_documentation"]
+  debugging:
+    enabled: true
+    focus_areas: ["plain_language_explanation", "smallest_fix", "verification"]
+  test_suggestions:
+    enabled: true
+    focus_areas: ["edge_cases", "acceptance_criteria", "error_handling"]
+productivity:
+  track_time_per_task: true
+  track_commits_per_week: true
+  track_checker_pass_rate: true
+verification:
+  review_ai_suggestions: true
+  run_tests_before_commit: true
+  keep_person_in_control: true
